@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #071428;
+  --color-navy-panel: #0a1b36;
+  --color-navy-deep: #050e1c;
+  --color-cyan-pill: #7ee0f7;
+  --color-gold: #d4b84a;
+  --color-gold-soft: #c9a227;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #071428;
+  color: #e8eef4;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}

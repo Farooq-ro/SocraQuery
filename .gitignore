@@ -1,0 +1,31 @@
+venv/
+.venv/
+__pycache__/
+__pycache__ - Copy/
+*.pyc
+.pytest_cache/
+
+frontend/node_modules/
+frontend/dist/
+
+.cursor/
+.vscode/
+.idea/
+
+backend/app_data.db
+data/
+
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+*.pdf
+*.zip
+*.docx
+New Text Document.txt
+pipeline_accumulator.txt
+improvements.txt
+
+*.json
+!**/package.json
+!**/package-lock.json
+!**/tsconfig.json
